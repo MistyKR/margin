@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*OFL.txt -text
+*.png -text
+*.jpg -text
+*.ico -text
+*.woff2 -text

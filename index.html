@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10121c">
+<meta name="description" content="MARGIN，本地写作空间">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=folio-signal-axis1">
+<script src="app.js?v=folio-signal-axis1" defer></script>
+<title>MARGIN · 叙事罗盘</title>
+</head>
+<body>
+<a class="skip" href="#main">跳到内容</a>
+<header class="mast"><a class="home-back" id="home-back" href="#/home" hidden><span aria-hidden="true">←</span> 返回首页</a><a class="identity" href="#/home"><img src="mark.svg" alt="" width="23" height="23">MARGIN</a><span>私 人 书 写 空 间</span></header>
+<main id="main" tabindex="-1">
+<dialog id="mobile-sheet" class="idea-dialog" aria-labelledby="mobile-sheet-title">
+  <header class="mobile-sheet-head"><h2 id="mobile-sheet-title"></h2><button id="mobile-sheet-close" type="button" autofocus>关闭</button></header>
+  <div id="mobile-sheet-body"></div>
+</dialog>
+<section data-screen="home" aria-labelledby="home-title">
+  <div class="hero">
+    <div class="hero-label"><h1 id="home-title">叙事<em>罗盘</em></h1><p class="label">NARRATIVE<br>COMPASS</p><p class="sub">以写作为针，<br>在故事之中，校准世界。</p><button class="motion-switch" id="motion-toggle" type="button" aria-pressed="false"><span>罗盘动效</span><small aria-hidden="true">OFF</small></button></div>
+    <div class="compass">
+      <svg class="reference-dial" viewBox="0 438 899 870" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="dial-clean-edge" gradientUnits="userSpaceOnUse" cx="450" cy="853" r="390">
+            <stop offset=".965" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+          </radialGradient>
+          <mask id="dial-clean" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <rect x="0" y="438" width="899" height="870" fill="url(#dial-clean-edge)"/>
+            <path fill="white" d="M423 446h51v27h-51z M39 839h39v28H39z M825 839h39v28h-39z M428 1225h42v26h-42z"/>
+          </mask>
+        </defs>
+        <g class="flower-recess" mask="url(#flower-recess-mask)">
+          <rect x="70" y="470" width="760" height="760" fill="url(#flower-recess-ink)"/>
+          <g fill="none" stroke="#72717b" stroke-opacity=".3">
+            <circle cx="450" cy="853" r="279"/><circle cx="450" cy="853" r="251" stroke-dasharray="3 5"/>
+            <path d="M450 494v720M91 853h718"/>
+          </g>
+        </g>
+        <g mask="url(#dial-clean)"><g class="dial-engraving"><use href="#engraving-art"/></g></g>
+      </svg>
+      <svg class="lab-plate" viewBox="0 438 899 870" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="lab-repair-stock" gradientUnits="userSpaceOnUse" cx="450" cy="853" r="365">
+            <stop stop-color="#252531"/><stop offset=".62" stop-color="#1e1e29"/><stop offset="1" stop-color="#191a24"/>
+          </radialGradient>
+          <filter id="lab-repair-fade"><feGaussianBlur stdDeviation="1.35"/></filter>
+          <mask id="lab-repair-window" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <g fill="#fff" stroke="#fff" stroke-width="15" stroke-linejoin="round" filter="url(#lab-repair-fade)">
+              <use href="#flower-silhouette"/>
+              <path d="M265 1028L308 988H588L626 1028L588 1067H308Z"/>
+            </g>
+          </mask>
+        </defs>
+        <g mask="url(#lab-repair-window)">
+          <rect width="899" y="438" height="870" fill="url(#lab-repair-stock)"/>
+          <g fill="none" stroke="#8b8692" stroke-width="1.05">
+            <circle cx="450" cy="853" r="346" opacity=".57"/>
+            <circle cx="450" cy="853" r="315" opacity=".59" stroke-dasharray="2.6 4.1"/>
+            <circle cx="450" cy="853" r="277" opacity=".32"/>
+            <circle cx="450" cy="853" r="255" opacity=".55"/>
+            <circle cx="450" cy="853" r="189" opacity=".28"/>
+            <circle cx="450" cy="853" r="115" opacity=".28"/>
+            <path d="M450 496V1218 M84 853H816 M196 599l508 508 M196 1107l508-508" opacity=".51"/>
+          </g>
+        </g>
+      </svg>
+      <svg class="slanted-orbit" viewBox="0 438 899 870" aria-hidden="true" focusable="false">
+        <defs><mask id="slanted-orbit-gap" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+          <rect x="0" y="438" width="899" height="870" fill="white"/>
+          <use href="#flower-silhouette" fill="black" stroke="black" stroke-width="10" stroke-linejoin="round"/>
+        </mask>
+          <clipPath id="slanted-back" clipPathUnits="userSpaceOnUse"><rect x="0" y="438" width="899" height="414"/></clipPath>
+          <clipPath id="slanted-front" clipPathUnits="userSpaceOnUse"><rect x="0" y="851.85" width="899" height="457"/></clipPath>
+        </defs>
+        <g class="orbit-back-mask" mask="url(#slanted-orbit-gap)">
+          <g class="slanted-behind" transform="rotate(-36 450 852)" clip-path="url(#slanted-back)">
+            <ellipse class="slanted-track" cx="450" cy="852" rx="345" ry="108" pathLength="100"/>
+            <ellipse class="slanted-light" cx="450" cy="852" rx="345" ry="108" pathLength="100"/>
+            <ellipse class="slanted-star" cx="450" cy="852" rx="345" ry="108" pathLength="100"/>
+          </g>
+        </g>
+      </svg>
+      <svg class="flower-layer" viewBox="0 438 899 870" aria-hidden="true" focusable="false">
+        <defs>
+          <!-- Keep every original pixel outside the narrow baked-orbit band. -->
+          <ellipse id="baked-orbit" cx="461.84" cy="846.78" rx="307" ry="96"
+            transform="rotate(-34.25 461.84 846.78)" fill="none"/>
+          <g id="old-red-marks">
+            <path d="M450 493v22 M220 580l18 21 M680 580l-18 21 M176 1095l24-41 M254 941l14-19 M691 680l11 21 M708 1117l-22-21" fill="none" stroke-width="19" stroke-linecap="round"/>
+            <circle cx="202" cy="1052" r="16" stroke="none"/>
+            <circle cx="177" cy="1094" r="12" stroke="none"/>
+            <circle cx="94" cy="853" r="9" stroke="none"/><circle cx="806" cy="853" r="9" stroke="none"/>
+          </g>
+          <mask id="intact-engraving" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <rect x="0" y="438" width="899" height="870" fill="white"/>
+            <use href="#baked-orbit" stroke="black" stroke-width="42"/>
+            <use href="#old-red-marks" fill="black" stroke="black"/>
+          </mask>
+          <mask id="repair-band" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <use href="#baked-orbit" stroke="white" stroke-width="46"/>
+            <use href="#old-red-marks" fill="white" stroke="white"/>
+          </mask>
+          <image id="engraving-source" href="compass-art.png" width="899" height="1750"/>
+          <g id="engraving-art">
+            <use href="#engraving-source" mask="url(#intact-engraving)"/>
+            <g mask="url(#repair-band)"><use href="#engraving-source" filter="url(#quiet-compass-red)"/></g>
+          </g>
+          <filter id="quiet-compass-red" x="70" y="470" width="760" height="760" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  16 -24 8 0 -1.02" result="redMaskCore"/>
+            <feMorphology in="redMaskCore" operator="dilate" radius=".65" result="redMask"/>
+            <feComposite in="SourceGraphic" in2="redMask" operator="out" result="cleanPixels"/>
+            <feGaussianBlur in="cleanPixels" stdDeviation="2.45" result="nearbyClean"/>
+            <feComponentTransfer in="nearbyClean" result="opaqueClean"><feFuncA type="linear" slope="8"/></feComponentTransfer>
+            <feComposite in="opaqueClean" in2="redMask" operator="in" result="filled"/>
+            <feComposite in="cleanPixels" in2="filled" operator="arithmetic" k2="1" k3="1"/>
+          </filter>
+          <g id="flower-silhouette">
+            <path d="M450 496C449 624 422 647 374 702C320 764 379 812 450 902C510 817 573 776 528 704C489 646 450 622 450 496Z"/>
+            <path d="M450 901C416 850 384 784 322 779C262 778 237 835 147 849L87 853L147 858C229 862 253 933 319 944C361 952 420 932 450 901Z"/>
+            <path d="M450 901C484 850 516 784 578 779C640 778 664 835 753 849L811 853L753 858C672 862 647 933 581 944C539 952 480 932 450 901Z"/>
+            <path d="M450 891C367 908 327 979 366 1043C415 1098 444 1135 450 1218C456 1135 486 1098 534 1043C573 979 533 908 450 891Z"/>
+            <path d="M444 677h12c7 51 22 86 54 113-27 25-43 60-60 110-14-50-35-86-61-110 30-29 46-66 55-113Z"/>
+          </g>
+          <mask id="straight-connector-depth" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="990">
+            <rect x="0" y="438" width="899" height="990" fill="white"/>
+            <use href="#flower-silhouette" fill="black" stroke="black" stroke-width="3" stroke-linejoin="round"/>
+          </mask>
+          <mask id="parked-flower-gap" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <rect x="0" y="438" width="899" height="870" fill="white"/>
+            <use href="#flower-silhouette" fill="black" stroke="black" stroke-width="9" stroke-linejoin="round"/>
+          </mask>
+          <mask id="spinning-flower-shape" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <use href="#flower-silhouette" fill="white"/>
+          </mask>
+          <mask id="flower-recess-mask" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <use href="#flower-silhouette" fill="white" stroke="white" stroke-width="12" stroke-linejoin="round"/>
+          </mask>
+          <mask id="printed-button-gap" maskUnits="userSpaceOnUse" x="0" y="438" width="899" height="870">
+            <rect x="0" y="438" width="899" height="870" fill="white"/>
+            <path d="M265 1028L308 988H588L626 1028L588 1067H308Z" fill="black"/>
+          </mask>
+          <radialGradient id="flower-recess-ink" gradientUnits="userSpaceOnUse" cx="450" cy="853" r="362">
+            <stop stop-color="#1e1f2b"/><stop offset="1" stop-color="#181924"/>
+          </radialGradient>
+          <linearGradient id="flower-silver" gradientUnits="userSpaceOnUse" x1="448" y1="989" x2="440" y2="1065">
+            <stop stop-color="#e9ddd6"/><stop offset=".30" stop-color="#d5c9c4"/><stop offset=".74" stop-color="#b5a9a5"/><stop offset="1" stop-color="#918583"/>
+          </linearGradient>
+          <linearGradient id="flower-shade" gradientUnits="userSpaceOnUse" x1="450" y1="1065" x2="519" y2="993">
+            <stop stop-color="#1b1b1e"/><stop offset=".65" stop-color="#28262b"/><stop offset="1" stop-color="#3d373b"/>
+          </linearGradient>
+        </defs>
+        <g mask="url(#spinning-flower-shape)">
+          <path d="M265 1028L308 988H450V1067H308Z" fill="url(#flower-silver)"/>
+          <path d="M450 988H588L626 1028L588 1067H450Z" fill="url(#flower-shade)"/>
+          <g mask="url(#printed-button-gap)">
+            <use href="#engraving-art"/>
+          </g>
+        </g>
+      </svg>
+      <svg class="lab-petals" viewBox="0 438 899 870" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="lab-foil-grain" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+            <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" seed="32" result="grain"/>
+            <feColorMatrix in="grain" type="matrix" values="0.21 .21 .21 0 .16  .21 .21 .21 0 .16  .21 .21 .21 0 .16  0 0 0 0 .52" result="neutral"/>
+            <feComposite in="neutral" in2="SourceAlpha" operator="in" result="grainInMetal"/>
+            <feBlend in="SourceGraphic" in2="grainInMetal" mode="soft-light"/>
+          </filter>
+          <linearGradient id="lab-nib-silver" gradientUnits="userSpaceOnUse" x1="414" x2="493" y1="806" y2="810">
+            <stop stop-color="#dad3c9"/><stop offset=".43" stop-color="#f2e8db"/><stop offset=".5" stop-color="#b4a9a3"/><stop offset=".53" stop-color="#e5d8cf"/><stop offset="1" stop-color="#bfb2ad"/>
+          </linearGradient>
+          <linearGradient id="foil-north" gradientUnits="userSpaceOnUse" x1="342" y1="755" x2="464" y2="665"><stop offset="0" stop-color="#242329"/><stop offset="0.26" stop-color="#504e51"/><stop offset="0.69" stop-color="#d9d5d0"/><stop offset="1" stop-color="#efe6dc"/></linearGradient>
+          <linearGradient id="fold-north" gradientUnits="userSpaceOnUse" x1="462" y1="609" x2="554" y2="758"><stop offset="0" stop-color="#d2cbc8"/><stop offset="0.26" stop-color="#988f8e"/><stop offset="0.69" stop-color="#302c33"/><stop offset="1" stop-color="#101017"/></linearGradient>
+          <linearGradient id="foil-east" gradientUnits="userSpaceOnUse" x1="586" y1="778" x2="615" y2="866"><stop offset="0" stop-color="#26252b"/><stop offset="0.26" stop-color="#3b363a"/><stop offset="0.69" stop-color="#ddd7d2"/><stop offset="1" stop-color="#f6eee5"/></linearGradient>
+          <linearGradient id="fold-east" gradientUnits="userSpaceOnUse" x1="561" y1="930" x2="638" y2="854"><stop offset="0" stop-color="#201f27"/><stop offset="0.26" stop-color="#4a4346"/><stop offset="0.69" stop-color="#766f70"/><stop offset="1" stop-color="#c2ada3"/></linearGradient>
+          <linearGradient id="foil-south" gradientUnits="userSpaceOnUse" x1="367" y1="955" x2="452" y2="973"><stop offset="0" stop-color="#beb7b4"/><stop offset="0.26" stop-color="#a5a09d"/><stop offset="0.69" stop-color="#676264"/><stop offset="1" stop-color="#292730"/></linearGradient>
+          <linearGradient id="fold-south" gradientUnits="userSpaceOnUse" x1="541" y1="988" x2="444" y2="1105"><stop offset="0" stop-color="#201f25"/><stop offset="0.26" stop-color="#635a5d"/><stop offset="0.69" stop-color="#bcb3ae"/><stop offset="1" stop-color="#e0d8ce"/></linearGradient>
+          <linearGradient id="foil-west" gradientUnits="userSpaceOnUse" x1="291" y1="803" x2="327" y2="881"><stop offset="0" stop-color="#a89d97"/><stop offset="0.26" stop-color="#ebe2d8"/><stop offset="0.69" stop-color="#faf4eb"/><stop offset="1" stop-color="#c6b8b0"/></linearGradient>
+          <linearGradient id="fold-west" gradientUnits="userSpaceOnUse" x1="333" y1="931" x2="290" y2="863"><stop offset="0" stop-color="#242126"/><stop offset="0.26" stop-color="#332e33"/><stop offset="0.69" stop-color="#706668"/><stop offset="1" stop-color="#d4c9bf"/></linearGradient>
+        </defs>
+        <g class="lab-petal" data-bearing="0" transform="rotate(0 450 853)">
+          <g filter="url(#lab-foil-grain)">
+            <path d="M450 496C449 624 422 647 374 702C320 764 379 812 450 902C510 817 573 776 528 704C489 646 450 622 450 496Z" fill="url(#foil-north)"/>
+            <path d="M450 496C449 614 486 650 458 687C429 725 423 755 450 902C510 817 573 776 528 704C489 646 450 622 450 496Z" fill="url(#fold-north)"/>
+          </g>
+        </g>
+        <g class="lab-petal" data-bearing="0" transform="rotate(0 450 853)">
+          <g filter="url(#lab-foil-grain)">
+            <path d="M450 901C484 850 516 784 578 779C640 778 664 835 753 849L811 853L753 858C672 862 647 933 581 944C539 952 480 932 450 901Z" fill="url(#foil-east)"/>
+            <path d="M450 901C524 872 564 852 634 853L811 853L753 858C672 862 647 933 581 944C539 952 480 932 450 901Z" fill="url(#fold-east)"/>
+          </g>
+        </g>
+        <g class="lab-petal" data-bearing="0" transform="rotate(0 450 853)">
+          <g filter="url(#lab-foil-grain)">
+            <path d="M450 891C367 908 327 979 366 1043C415 1098 444 1135 450 1218C456 1135 486 1098 534 1043C573 979 533 908 450 891Z" fill="url(#foil-south)"/>
+            <path d="M450 891C464 944 415 992 447 1040C475 1082 454 1131 450 1218C456 1135 486 1098 534 1043C573 979 533 908 450 891Z" fill="url(#fold-south)"/>
+          </g>
+        </g>
+        <g class="lab-petal" data-bearing="0" transform="rotate(0 450 853)">
+          <g filter="url(#lab-foil-grain)">
+            <path d="M450 901C416 850 384 784 322 779C262 778 237 835 147 849L87 853L147 858C229 862 253 933 319 944C361 952 420 932 450 901Z" fill="url(#foil-west)"/>
+            <path d="M450 901C399 880 354 838 304 847C249 856 215 855 147 849L87 853L147 858C229 862 253 933 319 944C361 952 420 932 450 901Z" fill="url(#fold-west)"/>
+          </g>
+        </g>
+        <path d="M450 684C454 739 467 768 502 793C478 816 460 846 450 903C440 846 422 816 398 793C433 768 446 739 450 684Z" fill="url(#lab-nib-silver)" stroke="#29252f" stroke-width="1.1"/>
+        <path d="M450 695v115" stroke="#3c3337" stroke-width="1.45"/><circle cx="450" cy="787" r="6.4" fill="#28232a"/>
+      </svg>
+      <svg class="slanted-orbit orbit-front-layer" viewBox="0 438 899 870" aria-hidden="true" focusable="false">
+        <g class="slanted-ahead" transform="rotate(-36 450 852)" clip-path="url(#slanted-front)">
+          <ellipse class="slanted-track" cx="450" cy="852" rx="345" ry="108" pathLength="100"/>
+          <ellipse class="slanted-light" cx="450" cy="852" rx="345" ry="108" pathLength="100"/>
+          <ellipse class="slanted-star" cx="450" cy="852" rx="345" ry="108" pathLength="100"/>
+        </g>
+      </svg>
+      <svg class="compass-links" viewBox="0 438 899 990" aria-hidden="true" focusable="false">
+        <g class="lab-track-fx">
+          <path class="lab-track-tail"/>
+          <path class="lab-track-tip"/>
+          <g class="lab-track-confirm" transform="translate(462 1211)">
+            <circle r="10" class="lab-confirm-ripple"/>
+            <path d="M0-8 6 0 0 8-6 0Z"/>
+          </g>
+        </g>
+        <g class="orbit-connectors" mask="url(#straight-connector-depth)">
+          <line class="orbit-connector guide-archive" data-orbit-label="north" x1="222.45" y1="586.95" x2="222.45" y2="586.95"/>
+          <line class="orbit-connector guide-outline" data-orbit-label="northeast" x1="701.55" y1="586.95" x2="701.55" y2="586.95"/>
+          <line class="orbit-connector guide-inspiration" data-orbit-label="southwest" x1="179.89" y1="1073.41" x2="179.89" y2="1073.41"/>
+          <line class="orbit-connector guide-people" data-orbit-label="southeast" x1="732.19" y1="1087.87" x2="732.19" y2="1087.87"/>
+          <line class="orbit-connector guide-world" data-orbit-label="south" x1="381.47" y1="1201.82" x2="381.47" y2="1201.82"/>
+        </g>
+        <g class="orbit-marker guide-archive" data-track-angle="-132" transform="translate(222.45 586.95)"><circle r="6.1"/><circle r="2.55"/></g>
+        <g class="orbit-marker guide-outline" data-track-angle="-48" transform="translate(701.55 586.95)"><circle r="6.1"/><circle r="2.55"/></g>
+        <g class="orbit-marker guide-inspiration" data-track-angle="142" transform="translate(179.89 1073.41)"><circle r="6.1"/><circle r="2.55"/></g>
+        <g class="orbit-marker guide-people" data-track-angle="41" transform="translate(732.19 1087.87)"><circle r="6.1"/><circle r="2.55"/></g>
+        <g class="orbit-marker guide-world" data-track-angle="103" transform="translate(381.47 1201.82)"><circle r="6.1"/><circle r="2.55"/></g>
+      </svg>
+      <svg class="compass-motion" viewBox="0 0 100 110" aria-hidden="true" focusable="false">
+        <g transform="translate(50 46.16)">
+          <g class="motion-outer"><circle r="42" pathLength="360"/></g>
+          <g class="motion-inner"><circle r="37" pathLength="360"/><path d="M0 -38v2M0 36v2M-38 0h2M36 0h2"/></g>
+        </g>
+        <circle class="six-pulse" cx="50" cy="46.16" r="40"/><g class="motion-lock"><line x1="50" y1="86.16" x2="50" y2="90" pathLength="1"/><circle cx="50" cy="90" r=".75"/></g>
+      </svg>
+      <svg id="dial" viewBox="0 0 360 350" aria-hidden="true">
+        <defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e5dfd3"/><stop offset="1" stop-color="#7e7c84"/></linearGradient></defs>
+        <path d="M180 12V338M14 175H346M64 59L296 291M64 291L296 59" class="axis"/>
+        <circle cx="180" cy="175" r="137" class="axis"/><circle cx="180" cy="175" r="122" class="ring"/>
+        <circle cx="180" cy="175" r="96" class="axis"/><circle cx="180" cy="175" r="74" class="ring"/>
+        <path d="M180 54L301 175 180 296 59 175Z M180 101L254 175 180 249 106 175Z" class="axis"/>
+        <g id="ticks"></g><path d="M180 38A137 137 0 0 1 317 175M180 312A137 137 0 0 1 83 272M84 271L277 78" class="signal"/>
+        <circle cx="277" cy="78" r="4" fill="#c3787d"/><circle cx="83" cy="272" r="2.6" fill="#c3787d"/>
+        <g fill="url(#metal)" stroke="#100f18" stroke-width="1.2">
+          <path d="M180 112l21 42-21 20-21-20Z M180 238l21-42-21-20-21 20Z M117 175l41-21 22 21-22 21Z M243 175l-41-21-22 21 22 21Z"/>
+          <path d="M180 118v113m-56-56h112" fill="none"/><circle cx="180" cy="175" r="4" fill="#8d3d48"/>
+        </g>
+      </svg>
+      <span class="writer-entry-glow" aria-hidden="true"></span>
+      <a class="point north" href="#/archive">作品库</a>
+      <a class="point northeast" href="#/write/outline">大纲</a>
+      <a class="point southwest" href="#/inspiration">灵感</a>
+      <a class="point southeast" href="#/write/people">人物</a>
+      <a class="point south" href="#/write/world">世界</a>
+      <a class="point center" href="#/write"><svg class="continue-edge" viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M9 1H91L99.65 25L91 49H9L.35 25Z" vector-effect="non-scaling-stroke"/></svg>继续写作</a>
+    </div>
+    <div class="petal-lab-controls" role="group" aria-label="四棱花动效预览">
+      <span>四棱花动效试验</span><button type="button" data-petal-demo="ripple">逐瓣归位</button><button type="button" data-petal-demo="counter">对瓣反转</button>
+    </div>
+    <p class="micro compass-foot"><span>NARRATIVE INDEX / VOL. 01</span><span>✦</span><span>FIG. 001</span></p>
+  </div>
+  <article class="paper recent"><p class="label">↳ CURRENT MANUSCRIPT</p><h2 id="latest-title">雾港来信</h2><p class="quote" id="latest-line"></p><a class="action" id="recent-action" href="#/write">继续写作 <span>↗</span></a></article>
+</section>
+<section data-screen="archive" hidden aria-labelledby="archive-title">
+  <div class="archive-ink-wash" aria-hidden="true"></div>
+  <div class="folio-head">
+    <div class="heading"><h1 id="archive-title">作品<em>坐标</em></h1><p class="label">MANUSCRIPT<br>ATLAS</p><p class="sub">每一部小说，都是一处被标记的手稿坐标。</p></div>
+    <div class="folio-tools">
+      <label class="visually-hidden" for="work-search">搜索作品</label><input type="search" id="work-search" placeholder="搜索作品、关键词或片段">
+      <div class="folio-filters" id="work-filters" aria-label="作品筛选" role="group">
+        <button type="button" data-filter="" aria-pressed="true">全部</button><button type="button" data-filter="长篇" aria-pressed="false">长篇</button><button type="button" data-filter="短篇" aria-pressed="false">短篇</button><button type="button" data-filter="构思" aria-pressed="false">构思</button><button type="button" data-filter="完结" aria-pressed="false">完结</button>
+      </div>
+    </div>
+  </div>
+  <div class="archive-art atlas-stage" id="atlas-stage" role="group" aria-label="手稿卡片" aria-describedby="atlas-hint" tabindex="0">
+    <span class="atlas-north" aria-hidden="true">XII</span><span class="atlas-west" aria-hidden="true">IX</span><span class="atlas-east" aria-hidden="true">III</span>
+    <div class="atlas-rule atlas-rule-top" aria-hidden="true"></div><div class="atlas-rule atlas-rule-bottom" aria-hidden="true"></div>
+    <template id="manuscript-template"><article class="manuscript-card folio-ticket"><small data-card="id"></small><strong data-card="title"></strong><span class="folio-stamp" data-card="tag"></span><span data-card="count"></span><p data-card="excerpt"></p><i class="atlas-edge-light" aria-hidden="true"></i></article></template>
+    <p id="work-empty" hidden>没有符合条件的手稿。</p>
+  </div>
+  <p id="atlas-hint" class="atlas-hint">左右滑动手稿卡片<span aria-hidden="true"> · </span>也可用方向键</p>
+  <div class="atlas-controls" aria-label="手稿轮阅" role="group"><button type="button" id="work-prev" aria-label="上一份手稿">‹</button><output id="work-page" aria-label="当前页与总页数"></output><button type="button" id="work-next" aria-label="下一份手稿">›</button></div>
+  <button class="mobile-only" type="button" id="mobile-work-tools" aria-haspopup="dialog">手稿目录与管理</button>
+  <div class="paper index" id="work-index"><p class="label">THE INDEX / 手稿目录</p><div id="works"></div><div class="shelf-actions"><button class="action" id="new-work" type="button">＋ 新建作品</button><button id="trash-work" type="button">删除作品</button><button id="trash-toggle" type="button" aria-expanded="false" aria-controls="work-trash">回收站 <span id="trash-count">0</span></button></div>
+    <div class="shelf-actions backup-actions" aria-label="手稿备份"><button id="read-archive" type="button">通读作品</button><button id="snapshot-archive" type="button">手稿快照</button><button id="export-manuscript" type="button" aria-describedby="backup-target">导出作品备份</button><button id="import-manuscript" type="button">导入备份</button><input id="manuscript-file" type="file" accept=".json,application/json" hidden></div>
+    <p id="backup-target"></p><p id="backup-state" role="status"></p>
+    <dialog id="backup-review" aria-labelledby="backup-heading"><form id="backup-form"><h2 id="backup-heading">预览手稿备份</h2>
+      <p id="backup-summary"></p><p id="backup-parts"></p><p id="backup-excerpt"></p><p>恢复只会新建独立副本，不会覆盖现有手稿。</p><p id="backup-review-status" role="status"></p>
+      <div class="shelf-actions"><button id="backup-cancel" type="button" autofocus>取消</button><button id="backup-confirm" type="submit">恢复为副本</button></div>
+    </form></dialog>
+    <p id="work-state" role="status"></p>
+    <section id="work-trash" hidden aria-labelledby="trash-heading"><h2 id="trash-heading">回收站</h2><p id="trash-empty">回收站是空的。</p><ul id="trash-items"></ul></section>
+    <dialog id="trash-confirm" aria-labelledby="trash-title" aria-describedby="trash-description"><form id="trash-form" method="dialog"><h2 id="trash-title">删除作品</h2><p id="trash-description"></p><div class="shelf-actions"><button autofocus type="submit">取消</button><button id="trash-accept" type="submit">移到回收站</button></div></form></dialog></div>
+</section>
+<section data-screen="write" hidden aria-labelledby="write-title">
+  <div class="archive-ink-wash" aria-hidden="true"></div>
+  <div class="heading write-head"><h1 id="write-title">未写<em>之页</em></h1><p class="label">WRITING FIELD</p></div>
+  <p class="paper writer-empty" id="writer-empty" hidden>还没有作品。请返回首页，进作品库新建或恢复手稿。</p>
+  <div class="folio-writing-bar">
+    <label class="visually-hidden" for="draft-title">手稿标题</label><input id="draft-title" maxlength="80" autocomplete="off" placeholder="未命名作品">
+    <label class="visually-hidden" for="draft-kind">作品类型</label><select id="draft-kind"><option value="">类型</option><option>长篇</option><option>短篇</option></select>
+    <label class="visually-hidden" for="draft-progress">作品状态</label><select id="draft-progress"><option>构思</option><option>写作中</option><option>完结</option></select>
+    <div class="writer-status-row"><span id="save-state" role="status">已载入本地手稿</span><button type="button" id="writer-focus-toggle" aria-pressed="false">只留纸面</button></div>
+  </div>
+  <details id="chapter-bar" class="chapter-bar" hidden><summary aria-label="章节目录"><span class="chapter-seal">章</span><span id="chapter-current">第一章</span><span class="chapter-caption">章节目录</span></summary>
+    <div class="chapter-inside">
+      <div id="chapter-list" role="group" aria-label="切换章节"></div>
+      <form id="chapter-rename"><label for="chapter-name">章名</label><input id="chapter-name" maxlength="80" autocomplete="off"><button type="submit">保存章名</button></form>
+      <div class="chapter-actions"><button id="chapter-add" type="button">＋ 新建章节</button><button id="chapter-up" type="button">上移</button><button id="chapter-down" type="button">下移</button><button id="chapter-delete" type="button">删除本章</button></div>
+      <details id="chapter-bin"><summary>章节回收站 <span id="chapter-bin-count">0</span></summary><ul id="chapter-bin-list"></ul><p id="chapter-bin-empty">还没有删除的章节。</p></details>
+      <dialog id="chapter-delete-dialog" aria-labelledby="chapter-delete-title" aria-describedby="chapter-delete-detail">
+        <form id="chapter-delete-form"><h2 id="chapter-delete-title">移到章节回收站？</h2><p id="chapter-delete-detail"></p><p id="chapter-delete-error" role="status"></p>
+        <div class="chapter-actions"><button id="chapter-delete-cancel" type="button" autofocus>取消</button><button type="submit">移到章节回收站</button></div></form>
+      </dialog>
+      <p id="chapter-status" role="status"></p>
+    </div>
+  </details>
+  <div class="read-draft-bar" id="reader-entry" hidden><button type="button" id="read-draft">通读整稿</button><button type="button" id="snapshot-draft">手稿快照</button><button type="button" id="find-draft">整稿搜索</button></div>
+  <div class="folio-sheet">
+    <div class="writing paper" id="writing-surface">
+      <div class="chapter-turn-mask" aria-hidden="true"><span id="chapter-turn-edge"></span></div>
+      <label class="visually-hidden" for="draft">正文</label><textarea id="draft" placeholder="从第一句话开始……" spellcheck="false"></textarea>
+      <div id="draft-marks" hidden>
+        <div id="draft-measure" aria-hidden="true"></div><div id="draft-mark-layer"></div>
+      </div>
+      <div id="annotated-draft" hidden aria-label="带注释的正文"></div>
+    </div>
+    <div class="writer-tools" aria-label="手稿资料">
+      <a href="#/write/outline" aria-label="大纲">纲</a><a href="#/write/people" aria-label="人物">人</a><a href="#/write/world" aria-label="世界">界</a><a href="#/write/notes" aria-label="逐句注释">注</a>
+    </div>
+    <aside class="paper" id="sidebar-note" hidden aria-label="手稿资料">
+      <div id="general-panel"><label for="sidebar-text"></label><textarea id="sidebar-text" rows="4"></textarea><a class="action" href="#/write">收起资料</a></div>
+      <section id="sentence-panel" hidden aria-labelledby="sentence-heading">
+        <p class="label">MARGIN NOTES</p><h2 id="sentence-heading">逐句注释</h2>
+        <p class="sentence-tip">点正文里的一句，或点句尾的小下标。</p>
+        <form id="sentence-form" hidden aria-labelledby="sentence-form-title">
+          <div class="sentence-note-head"><strong id="sentence-form-title">句边批注</strong><button type="button" id="close-sentence" aria-label="收起这条批注">×</button></div>
+          <blockquote id="sentence-quote"></blockquote>
+          <label for="sentence-text">这一句的注释</label>
+          <textarea id="sentence-text" rows="3" maxlength="8000" placeholder="记下这一句的想法……"></textarea>
+          <p id="sentence-status" role="status"></p>
+          <div class="note-actions"><button type="submit" id="save-sentence">保存注释</button><button type="button" id="remove-sentence" hidden>移除注释</button></div>
+        </form>
+        <details id="legacy-note" hidden><summary>原来的整篇注记</summary><p id="legacy-text"></p></details>
+        <details id="unplaced-notes" hidden><summary>待重新定位的注释</summary><p class="sentence-tip">原句改动后无法定位的注释仍保留，可复制到新句。</p><ul id="unplaced-list"></ul></details>
+        <a class="action" id="back-to-draft" href="#/write">继续编辑正文 ↗</a>
+      </section>
+    </aside>
+    <div id="paper-resize" role="separator" aria-label="调整整张写作纸的高度" aria-orientation="horizontal" aria-controls="writing-surface" aria-valuemin="260" aria-valuemax="1800" aria-describedby="paper-resize-hint" tabindex="0"><span id="paper-resize-hint">上下拖动纸边</span></div>
+    <div class="write-status folio-writing-foot"><span>MANUSCRIPT / 正文</span><span id="count">0 字</span></div>
+  </div>
+</section>
+<section data-screen="inspiration" hidden aria-labelledby="inspiration-title">
+  <div class="archive-ink-wash" aria-hidden="true"></div>
+  <div class="folio-head">
+    <div class="heading"><h1 id="inspiration-title">灵感<em>频谱</em></h1><p class="label">FRAGMENT<br>SPECTRUM</p><p class="sub">捕捉稍纵即逝的念头、句子与画面。让灵感被看见、被保存、被写入。</p></div>
+    <div class="folio-tools">
+      <label class="visually-hidden" for="idea-search">搜索灵感</label><input type="search" id="idea-search" placeholder="搜索灵感、关键词或来源">
+      <div class="folio-filters" id="idea-filters" aria-label="灵感分类" role="group">
+        <button type="button" data-filter="" aria-pressed="true">全部</button><button type="button" data-filter="情节" aria-pressed="false">情节</button><button type="button" data-filter="句子" aria-pressed="false">句子</button><button type="button" data-filter="人物" aria-pressed="false">人物</button><button type="button" data-filter="世界" aria-pressed="false">世界</button>
+      </div>
+    </div>
+  </div>
+  <div class="frequency spectrum-stage">
+    <svg class="spectrum-waves" viewBox="0 0 800 520" preserveAspectRatio="none" aria-hidden="true"><polyline class="spectral-wave " points="0,39.0 10,41.8 20,44.5 30,47.1 40,49.6 50,51.9 60,53.9 70,55.7 80,57.1 90,58.2 100,59.0 110,59.4 120,59.5 130,59.2 140,58.6 150,57.8 160,56.6 170,55.3 180,53.7 190,52.0 200,50.2 210,48.4 220,46.6 230,44.8 240,43.1 250,41.5 260,40.1 270,39.0 280,38.0 290,37.3 300,36.8 310,36.6 320,36.6 330,36.9 340,37.4 350,38.1 360,38.9 370,39.9 380,40.9 390,42.0 400,43.0 410,44.1 420,45.0 430,45.8 440,46.4 450,46.8 460,47.0 470,46.9 480,46.6 490,45.9 500,45.0 510,43.9 520,42.4 530,40.7 540,38.9 550,36.8 560,34.6 570,32.4 580,30.1 590,27.8 600,25.6 610,23.5 620,21.5 630,19.8 640,18.3 650,17.1 660,16.2 670,15.6 680,15.5 690,15.6 700,16.2 710,17.1 720,18.3 730,19.9 740,21.8 750,23.9 760,26.2 770,28.7 780,31.3 790,34.0 800,36.6"/><polyline class="spectral-wave dotted" points="0,103.0 10,104.2 20,104.9 30,105.2 40,105.0 50,104.3 60,103.2 70,101.7 80,99.8 90,97.6 100,95.2 110,92.6 120,89.8 130,86.9 140,84.1 150,81.3 160,78.6 170,76.2 180,73.9 190,72.0 200,70.3 210,69.0 220,68.1 230,67.6 240,67.4 250,67.6 260,68.1 270,69.0 280,70.1 290,71.4 300,72.9 310,74.6 320,76.3 330,78.0 340,79.6 350,81.1 360,82.4 370,83.5 380,84.3 390,84.9 400,85.1 410,84.9 420,84.4 430,83.5 440,82.3 450,80.8 460,78.9 470,76.8 480,74.6 490,72.1 500,69.6 510,67.0 520,64.5 530,62.1 540,59.9 550,57.8 560,56.1 570,54.7 580,53.7 590,53.1 600,52.9 610,53.2 620,53.9 630,55.1 640,56.7 650,58.7 660,61.1 670,63.8 680,66.8 690,69.9 700,73.3 710,76.7 720,80.1 730,83.5 740,86.7 750,89.8 760,92.5 770,95.0 780,97.1 790,98.9 800,100.2"/><polyline class="spectral-wave " points="0,141.4 10,138.5 20,135.3 30,131.7 40,128.0 50,124.2 60,120.4 70,116.7 80,113.1 90,109.7 100,106.7 110,104.0 120,101.7 130,99.8 140,98.5 150,97.6 160,97.3 170,97.4 180,98.1 190,99.1 200,100.6 210,102.4 220,104.5 230,106.8 240,109.3 250,111.8 260,114.2 270,116.6 280,118.8 290,120.8 300,122.5 310,123.8 320,124.7 330,125.2 340,125.3 350,124.9 360,124.1 370,122.9 380,121.2 390,119.2 400,117.0 410,114.4 420,111.7 430,109.0 440,106.2 450,103.4 460,100.8 470,98.5 480,96.4 490,94.7 500,93.3 510,92.5 520,92.1 530,92.3 540,93.0 550,94.2 560,96.0 570,98.2 580,100.9 590,104.0 600,107.4 610,111.1 620,115.0 630,119.0 640,123.0 650,127.0 660,130.8 670,134.4 680,137.6 690,140.5 700,143.0 710,145.0 720,146.4 730,147.4 740,147.7 750,147.5 760,146.7 770,145.4 780,143.6 790,141.3 800,138.7"/><polyline class="spectral-wave " points="0,152.4 10,149.9 20,147.5 30,145.4 40,143.5 50,141.9 60,140.6 70,139.7 80,139.0 90,138.7 100,138.7 110,139.1 120,139.7 130,140.5 140,141.6 150,142.9 160,144.3 170,145.8 180,147.3 190,148.8 200,150.3 210,151.7 220,153.0 230,154.1 240,155.0 250,155.7 260,156.2 270,156.4 280,156.3 290,156.1 300,155.6 310,154.9 320,154.0 330,153.0 340,151.9 350,150.7 360,149.5 370,148.3 380,147.1 390,146.1 400,145.2 410,144.5 420,144.1 430,143.8 440,143.9 450,144.3 460,144.9 470,145.9 480,147.1 490,148.6 500,150.4 510,152.4 520,154.7 530,157.0 540,159.5 550,162.0 560,164.6 570,167.1 580,169.5 590,171.7 600,173.8 610,175.6 620,177.1 630,178.4 640,179.3 650,179.8 660,180.0 670,179.8 680,179.2 690,178.3 700,177.1 710,175.5 720,173.7 730,171.7 740,169.4 750,167.1 760,164.6 770,162.1 780,159.6 790,157.2 800,155.0"/><polyline class="spectral-wave dotted" points="0,170.0 10,169.9 20,170.2 30,170.9 40,172.1 50,173.6 60,175.5 70,177.6 80,179.9 90,182.3 100,184.9 110,187.4 120,189.9 130,192.3 140,194.6 150,196.6 160,198.3 170,199.8 180,200.9 190,201.6 200,202.0 210,202.1 220,201.8 230,201.1 240,200.2 250,199.1 260,197.7 270,196.1 280,194.5 290,192.8 300,191.1 310,189.5 320,188.0 330,186.8 340,185.7 350,185.0 360,184.6 370,184.5 380,184.8 390,185.4 400,186.5 410,187.9 420,189.6 430,191.7 440,194.0 450,196.5 460,199.2 470,202.0 480,204.9 490,207.7 500,210.5 510,213.0 520,215.4 530,217.5 540,219.2 550,220.6 560,221.5 570,222.1 580,222.1 590,221.7 600,220.8 610,219.5 620,217.7 630,215.6 640,213.1 650,210.3 660,207.3 670,204.1 680,200.8 690,197.4 700,194.1 710,190.9 720,187.8 730,185.0 740,182.4 750,180.2 760,178.3 770,176.9 780,175.8 790,175.2 800,175.0"/><polyline class="spectral-wave " points="0,216.9 10,220.3 20,223.8 30,227.4 40,230.9 50,234.3 60,237.5 70,240.5 80,243.1 90,245.3 100,247.1 110,248.4 120,249.2 130,249.6 140,249.4 150,248.8 160,247.8 170,246.5 180,244.7 190,242.8 200,240.6 210,238.3 220,235.9 230,233.6 240,231.4 250,229.3 260,227.5 270,226.0 280,224.9 290,224.1 300,223.8 310,224.0 320,224.6 330,225.6 340,227.1 350,229.0 360,231.3 370,233.8 380,236.6 390,239.6 400,242.7 410,245.8 420,248.8 430,251.7 440,254.4 450,256.7 460,258.8 470,260.4 480,261.5 490,262.1 500,262.2 510,261.7 520,260.7 530,259.2 540,257.1 550,254.5 560,251.6 570,248.2 580,244.6 590,240.7 600,236.7 610,232.6 620,228.6 630,224.6 640,220.9 650,217.5 660,214.3 670,211.6 680,209.4 690,207.7 700,206.5 710,205.8 720,205.7 730,206.2 740,207.1 750,208.6 760,210.5 770,212.7 780,215.3 790,218.2 800,221.2"/><polyline class="spectral-wave " points="0,279.2 10,281.1 20,282.7 30,284.0 40,285.1 50,285.9 60,286.3 70,286.4 80,286.3 90,285.9 100,285.2 110,284.3 120,283.3 130,282.1 140,280.9 150,279.6 160,278.3 170,277.1 180,276.0 190,275.0 200,274.1 210,273.5 220,273.1 230,272.9 240,272.9 250,273.2 260,273.8 270,274.5 280,275.5 290,276.6 300,277.9 310,279.3 320,280.7 330,282.2 340,283.6 350,284.9 360,286.2 370,287.3 380,288.1 390,288.8 400,289.1 410,289.2 420,288.9 430,288.4 440,287.5 450,286.3 460,284.7 470,282.9 480,280.9 490,278.6 500,276.2 510,273.6 520,270.9 530,268.2 540,265.5 550,262.9 560,260.4 570,258.0 580,255.9 590,254.1 600,252.6 610,251.3 620,250.4 630,249.9 640,249.8 650,250.0 660,250.6 670,251.4 680,252.7 690,254.1 700,255.9 710,257.8 720,259.9 730,262.0 740,264.2 750,266.5 760,268.6 770,270.7 780,272.7 790,274.4 800,276.0"/><polyline class="spectral-wave dotted" points="0,333.6 10,332.7 20,331.5 30,330.0 40,328.2 50,326.2 60,324.0 70,321.8 80,319.5 90,317.3 100,315.2 110,313.3 120,311.5 130,310.0 140,308.8 150,308.0 160,307.4 170,307.2 180,307.4 190,307.9 200,308.7 210,309.8 220,311.1 230,312.7 240,314.3 250,316.1 260,317.9 270,319.7 280,321.4 290,322.9 300,324.3 310,325.3 320,326.1 330,326.5 340,326.6 350,326.3 360,325.6 370,324.5 380,323.0 390,321.1 400,318.9 410,316.4 420,313.7 430,310.8 440,307.7 450,304.6 460,301.5 470,298.5 480,295.6 490,292.9 500,290.5 510,288.4 520,286.7 530,285.4 540,284.5 550,284.1 560,284.1 570,284.6 580,285.6 590,287.0 600,288.9 610,291.1 620,293.6 630,296.3 640,299.3 650,302.4 660,305.6 670,308.8 680,311.9 690,314.8 700,317.6 710,320.1 720,322.4 730,324.3 740,325.8 750,326.9 760,327.6 770,327.9 780,327.9 790,327.4 800,326.6"/><polyline class="spectral-wave " points="0,359.4 10,356.1 20,353.0 30,350.0 40,347.3 50,344.9 60,342.9 70,341.3 80,340.1 90,339.4 100,339.1 110,339.3 120,339.9 130,341.0 140,342.4 150,344.2 160,346.1 170,348.3 180,350.6 190,352.9 200,355.2 210,357.4 220,359.4 230,361.1 240,362.5 250,363.5 260,364.1 270,364.3 280,364.0 290,363.2 300,362.0 310,360.3 320,358.2 330,355.7 340,352.9 350,349.9 360,346.6 370,343.3 380,339.9 390,336.5 400,333.3 410,330.3 420,327.5 430,325.2 440,323.2 450,321.7 460,320.8 470,320.4 480,320.5 490,321.2 500,322.5 510,324.3 520,326.6 530,329.4 540,332.5 550,336.0 560,339.8 570,343.7 580,347.7 590,351.7 600,355.6 610,359.4 620,362.9 630,366.2 640,369.0 650,371.4 660,373.3 670,374.7 680,375.6 690,376.0 700,375.8 710,375.1 720,373.9 730,372.3 740,370.4 750,368.1 760,365.6 770,362.9 780,360.1 790,357.3 800,354.5"/><polyline class="spectral-wave " points="0,383.2 10,382.1 20,381.4 30,380.9 40,380.8 50,380.8 60,381.2 70,381.7 80,382.5 90,383.4 100,384.4 110,385.5 120,386.6 130,387.7 140,388.7 150,389.7 160,390.4 170,391.0 180,391.4 190,391.6 200,391.6 210,391.3 220,390.7 230,389.9 240,388.9 250,387.6 260,386.2 270,384.7 280,383.0 290,381.3 300,379.5 310,377.8 320,376.2 330,374.6 340,373.3 350,372.2 360,371.3 370,370.7 380,370.4 390,370.4 400,370.8 410,371.5 420,372.6 430,374.0 440,375.7 450,377.7 460,379.9 470,382.3 480,384.9 490,387.6 500,390.4 510,393.2 520,395.9 530,398.6 540,401.1 550,403.4 560,405.5 570,407.3 580,408.7 590,409.9 600,410.7 610,411.2 620,411.3 630,411.1 640,410.5 650,409.6 660,408.5 670,407.1 680,405.5 690,403.7 700,401.9 710,400.0 720,398.0 730,396.1 740,394.3 750,392.6 760,391.1 770,389.8 780,388.7 790,387.8 800,387.2"/><polyline class="spectral-wave dotted" points="0,413.9 10,415.4 20,417.2 30,419.1 40,421.0 50,423.0 60,425.0 70,426.8 80,428.5 90,429.9 100,431.2 110,432.1 120,432.7 130,433.0 140,432.9 150,432.5 160,431.8 170,430.7 180,429.4 190,427.8 200,426.1 210,424.1 220,422.2 230,420.1 240,418.2 250,416.3 260,414.6 270,413.1 280,411.9 290,410.9 300,410.4 310,410.2 320,410.5 330,411.1 340,412.2 350,413.7 360,415.6 370,417.8 380,420.3 390,423.2 400,426.2 410,429.4 420,432.7 430,436.0 440,439.2 450,442.4 460,445.4 470,448.1 480,450.5 490,452.5 500,454.2 510,455.4 520,456.2 530,456.5 540,456.4 550,455.8 560,454.7 570,453.2 580,451.4 590,449.2 600,446.7 610,444.1 620,441.2 630,438.3 640,435.4 650,432.5 660,429.7 670,427.1 680,424.7 690,422.6 700,420.8 710,419.3 720,418.3 730,417.6 740,417.2 750,417.3 760,417.7 770,418.4 780,419.4 790,420.7 800,422.2"/><polyline class="spectral-wave " points="0,467.8 10,470.3 20,472.4 30,474.2 40,475.6 50,476.6 60,477.2 70,477.2 80,476.9 90,476.1 100,474.9 110,473.3 120,471.5 130,469.4 140,467.1 150,464.7 160,462.3 170,460.0 180,457.7 190,455.7 200,454.0 210,452.5 220,451.5 230,450.9 240,450.8 250,451.1 260,452.0 270,453.3 280,455.1 290,457.3 300,460.0 310,463.0 320,466.2 330,469.7 340,473.4 350,477.0 360,480.7 370,484.2 380,487.6 390,490.6 400,493.4 410,495.7 420,497.5 430,498.9 440,499.6 450,499.9 460,499.5 470,498.6 480,497.1 490,495.1 500,492.7 510,489.8 520,486.6 530,483.1 540,479.3 550,475.5 560,471.6 570,467.8 580,464.1 590,460.6 600,457.4 610,454.5 620,452.1 630,450.1 640,448.6 650,447.6 660,447.1 670,447.1 680,447.6 690,448.5 700,449.9 710,451.7 720,453.7 730,456.0 740,458.5 750,461.0 760,463.6 770,466.1 780,468.4 790,470.5 800,472.4"/></svg>
+    <div class="spectrum-axis" aria-hidden="true"><i>f</i><span>2.0</span><span>1.6</span><span>1.2</span><span>0.8</span><span>0.4</span><span>0.2</span></div>
+    <div class="spectrum-reticle" aria-hidden="true"></div>
+    <div class="spectrum-scan" aria-hidden="true"></div>
+    <div class="signal-bands" id="signal-upper" aria-label="上行灵感"></div>
+    <div id="signal-idle"><i aria-hidden="true"></i><p id="signal-idle-text"></p></div>
+    <article id="signal-ticket" class="signal-ticket folio-ticket" aria-label="灵感详情" hidden>
+      <header><span id="signal-id">FRAGMENT / —</span><time id="signal-time"></time><button id="signal-delete" type="button">删除</button><button id="signal-close" type="button">收起</button></header>
+      <p id="signal-note" aria-live="polite">还没有捕捉到灵感。</p>
+      <p class="signal-meta"><span>类别 <b id="signal-kind">—</b></span><span>来源 <b id="signal-source">—</b></span></p>
+      <details id="signal-file" hidden><summary>写入作品 ›</summary>
+        <form id="file-idea"><label for="file-target">追加到所选作品的正文末尾</label><select id="file-target" required></select><button type="submit">确认追加</button><span id="file-state" role="status"></span></form>
+      </details>
+    </article>
+    <div class="signal-bands" id="signal-lower" aria-label="下行灵感"></div>
+  </div>
+  <div class="paper capture spectrum-paper">
+    <div class="capture-toolbar"><button id="idea-inbox" type="button">灵感收件箱 <b id="idea-total">0</b> <span aria-hidden="true">›</span></button><button id="idea-trash-open" type="button">灵感回收站 <b id="idea-trash-count">0</b></button><button id="idea-open" aria-expanded="false" aria-controls="capture" type="button">＋ 捕捉灵感</button></div>
+    <form id="capture" hidden>
+      <label for="idea" class="label">CAPTURE / 新灵感</label><textarea id="idea" maxlength="500" required placeholder="留下一句……"></textarea>
+      <div class="capture-fields"><label>类别<select id="idea-kind"><option>句子</option><option>情节</option><option>人物</option><option>世界</option></select></label><label>来源<input id="idea-source" maxlength="36" placeholder="突发念头"></label></div>
+      <button class="action" type="submit">捕捉并保存 <span>↳</span></button>
+    </form>
+    <p id="capture-state" role="status"></p><p class="label inbox-heading" tabindex="-1" id="inbox-heading">RECENT SIGNALS / 最近捕捉</p><ul id="ideas" aria-labelledby="inbox-heading"></ul>
+  </div>
+  <dialog id="idea-delete-dialog" class="idea-dialog" aria-labelledby="idea-delete-title" aria-describedby="idea-delete-detail">
+    <form id="idea-delete-form"><h2 id="idea-delete-title">删除这条灵感？</h2><p id="idea-delete-preview"></p><p id="idea-delete-detail">它会进入灵感回收站。已经写入作品的正文不会改动。</p><p id="idea-delete-status" role="status"></p>
+    <div class="snapshot-buttons"><button id="idea-delete-cancel" type="button" autofocus>取消</button><button type="submit">移到回收站</button></div>
+    </form>
+  </dialog>
+  <dialog id="idea-trash-dialog" class="idea-dialog" aria-labelledby="idea-trash-title">
+    <header class="snapshot-head"><h2 id="idea-trash-title">灵感回收站</h2><button id="idea-trash-close" type="button" autofocus>关闭</button></header>
+    <p id="idea-trash-status" role="status"></p><ul id="idea-trash-items"></ul>
+  </dialog>
+</section>
+<dialog id="purge-dialog" class="idea-dialog" aria-labelledby="purge-title" aria-describedby="purge-detail">
+  <form id="purge-form"><h2 id="purge-title"></h2><p id="purge-name"></p><p id="purge-detail"></p><p id="purge-status" role="status"></p>
+    <div class="snapshot-buttons"><button id="purge-cancel" type="button" autofocus>取消</button><button id="purge-confirm" type="submit">确认彻底删除</button></div>
+  </form>
+</dialog>
+<dialog id="snapshot-dialog" aria-labelledby="snapshot-title">
+  <header class="snapshot-head"><div><p class="label">MARGIN / 修订</p><h2 id="snapshot-title">手稿快照</h2><p id="snapshot-work"></p></div><button id="snapshot-close" type="button" autofocus>关闭</button></header>
+  <form id="snapshot-form">
+    <label for="snapshot-name">版本名（可留空）</label>
+    <div class="snapshot-compose"><input id="snapshot-name" maxlength="48" placeholder="例如：重写结尾之前"><button type="submit">留个版本</button></div>
+    <p class="snapshot-hint">只保存在此浏览器。恢复会新建一份作品，不覆盖现稿。</p>
+  </form>
+  <p id="snapshot-status" role="status"></p>
+  <ul id="snapshot-list" aria-label="已保存的版本"></ul>
+</dialog>
+<dialog id="snapshot-compare" aria-labelledby="compare-title">
+  <div class="compare-frame">
+    <header class="snapshot-head"><div><p class="label">MARGIN / 手稿修订</p><h2 id="compare-title">手稿对照</h2><p id="compare-version"></p></div><button id="compare-close" type="button" autofocus>返回快照</button></header>
+    <div class="compare-selects">
+      <label>快照章节<select id="compare-old-chapter"></select></label>
+      <label>现稿章节<select id="compare-new-chapter"></select></label>
+    </div>
+    <p id="compare-status" role="status"></p>
+    <div class="compare-switch" role="group" aria-label="选择显示版本"><button id="compare-show-old" type="button" aria-pressed="true">旧稿</button><button id="compare-show-new" type="button" aria-pressed="false">现在</button></div>
+    <div class="compare-moves" id="compare-moves" hidden role="group" aria-label="逐处浏览改动">
+      <button id="compare-prev" type="button">上一处</button>
+      <span id="compare-position" role="status"></span>
+      <button id="compare-next" type="button">下一处</button>
+    </div>
+    <div class="compare-spread">
+    <div class="compare-paper" data-side="old">
+      <section class="compare-pane" data-side="old" tabindex="0" aria-labelledby="compare-old-title"><h3 id="compare-old-title">旧稿 <small>· 划掉的字只在旧稿中</small></h3><div id="compare-old-text" class="compare-text"></div></section>
+      <section class="compare-pane" data-side="new" tabindex="0" aria-labelledby="compare-new-title"><h3 id="compare-new-title">现在 <small>· 朱色标出新增文字</small></h3><div id="compare-new-text" class="compare-text"></div></section>
+    </div>
+    <div id="compare-rail" role="group" aria-label="改动页签" hidden></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="snapshot-action" aria-labelledby="snapshot-action-title" aria-describedby="snapshot-action-detail">
+  <form id="snapshot-action-form"><h2 id="snapshot-action-title"></h2><p id="snapshot-action-detail"></p><p id="snapshot-action-status" role="status"></p>
+    <div class="snapshot-buttons"><button id="snapshot-cancel" type="button" autofocus>取消</button><button id="snapshot-confirm" type="submit"></button></div>
+  </form>
+</dialog>
+<dialog id="manuscript-reader" aria-labelledby="reader-title">
+  <div class="reader-frame">
+    <header class="reader-bar"><p class="label">MARGIN / 通读</p><h2 id="reader-title"></h2><button id="reader-close" type="button" autofocus>关闭通读</button></header>
+    <div class="reader-tools">
+      <label for="reader-jump">跳到章节</label><select id="reader-jump"></select>
+      <button id="reader-export" type="button" aria-describedby="reader-export-hint">导出纯正文</button>
+      <span id="reader-export-hint" class="visually-hidden">TXT 只含作品标题、章名和正文，不包含批注或写作资料。</span>
+    </div>
+    <details id="reader-find" class="reader-find">
+      <summary>整稿搜索<span id="reader-find-badge" aria-hidden="true"></span></summary>
+      <label class="visually-hidden" for="reader-find-input">在本作品正文中查找</label>
+      <input id="reader-find-input" type="search" maxlength="120" placeholder="输入人名、词语或一句话" autocomplete="off" spellcheck="false">
+      <p id="reader-find-status" role="status"></p>
+      <ol id="reader-find-list" aria-label="正文中的匹配"></ol>
+    </details>
+    <div id="reader-scroll" tabindex="0" aria-label="整稿正文"><div id="reader-chapters"></div></div>
+    <p id="reader-status" role="status"></p>
+  </div>
+</dialog>
+</main>
+<noscript>请开启 JavaScript 以使用页面导航和本地保存。</noscript>
+</body></html>
